@@ -437,3 +437,23 @@ section[id] { scroll-margin-top: 5rem }
   .feature-card, .feature-card:last-child { min-height: 15.5rem; padding: 1.15rem }
   section[id] { scroll-margin-top: 7.25rem }
 }
+
+/* Keep the existing navigation and let more of the desk image show on phones. */
+@media (max-width: 49rem) {
+  .hero-shade {
+    background:
+      linear-gradient(90deg, rgb(8 17 37 / 74%) 0%, rgb(12 22 49 / 43%) 58%, rgb(15 23 42 / 15%) 100%),
+      linear-gradient(0deg, rgb(12 18 37 / 30%), transparent 62%);
+  }
+  .hero h1 { font-size: clamp(2.25rem, 8vw, 3.4rem); line-height: 1.04 }
+  .hero-inner > p { max-width: 39ch; font-size: .94rem; line-height: 1.5 }
+}
+@media (max-width: 39rem) {
+  .hero-inner { padding-block: 2rem 4.75rem }
+  .hero h1 { max-width: 13ch; font-size: clamp(2rem, 7.6vw, 2.75rem) }
+  .hero-inner > p { max-width: 36ch; margin-block: .7rem .85rem; font-size: .9rem }
+}
+@media (max-width: 22rem) {
+  .hero { min-height: min(510px, 74svh) }
+  .hero-inner { padding-bottom: 4.5rem }
+}
